@@ -267,6 +267,24 @@
       background: rgba(255, 255, 255, 0.1);
     }
 
+    .btn-outline-primary {
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      padding: 13px 26px;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      transition: all .2s;
+    }
+
+    .btn-outline-primary:hover {
+      background: rgba(124, 58, 237, 0.08);
+      /* slight purple fade */
+    }
+
 
     .hero::before {
       content: '';
@@ -324,7 +342,7 @@
     .hero-microtrust {
       font-family: 'IBM Plex Mono', monospace;
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.5);
+      color: var(--muted);
       margin-bottom: 56px;
     }
 
@@ -1363,10 +1381,10 @@
         remote access to your BMS without a system overhaul.</p>
       <div class="hero-ctas fade-in">
         <a href="#" class="btn-white">Book a Demo</a>
-        <a href="#" class="btn-outline-white">▶ How it Works</a>
+        <a href="#" class="btn-outline-primary">▶ How it Works</a>
       </div>
       <p class="hero-microtrust fade-in">30 MIN · NO COMMITMENT</p>
-      <p style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #9ca3af; margin-top: -40px;"
+      <p style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--muted); margin-top: -40px;"
         class="fade-in">Onboarding in hours. No site visits required.</p>
 
       <div class="hero-screenshot-wrap fade-in" style="margin-top:40px;">
