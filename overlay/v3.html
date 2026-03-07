@@ -492,8 +492,6 @@
       height: 100%;
       pointer-events: none;
       z-index: 0;
-      mask-image: radial-gradient(circle at center, transparent 0%, black 85%);
-      -webkit-mask-image: radial-gradient(circle at center, transparent 0%, black 85%);
     }
 
     .section-dark .container {
@@ -1948,7 +1946,7 @@
           this.segments = Math.floor(Math.random() * 3) + 2;
           this.width = Math.random() * 0.4 + 0.6; // 0.6 - 1.0
           this.alpha = 0;
-          this.targetAlpha = Math.random() * 0.12 + 0.18; // 0.18 - 0.30 range (Refined for hero background)
+          this.targetAlpha = Math.random() * 0.1 + 0.25; // 0.25 - 0.35 range (Boldly visible)
           this.fadeSpeed = 0.008;
 
           let curX = this.points[0].x, curY = this.points[0].y;
